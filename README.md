@@ -10,7 +10,7 @@ FIFA World Cup 2022). It combines two independent data sources on every page:
 
 **Login:** `admin` / `admin`
 
-**Public link:** _add your Streamlit Community Cloud URL here_
+**Public link:** https://marios-m8-scouting.streamlit.app/
 
 ## Features (mapped to the task rubric)
 
